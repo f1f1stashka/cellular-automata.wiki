@@ -18,4 +18,11 @@ figure-stable-05
 
 ![image](https://github.com/user-attachments/assets/de2f4aa0-11f2-4874-a583-6663675f0565)
 
+figure-stable-06
+
+![image](https://github.com/user-attachments/assets/6aa55856-211f-43c7-baad-28708f51ee6e)
+
+figure-stable-07
+
+![image](https://github.com/user-attachments/assets/ff8245c6-d53d-42ff-8592-d3a034b3a65d)
 

@@ -1,4 +1,5 @@
 figure-oscillator-01
+
 3 phase
 
 ![image](https://github.com/user-attachments/assets/6aff45cc-5243-40b3-903c-a5e638c5836e)
@@ -6,7 +7,9 @@ figure-oscillator-01
 ![image](https://github.com/user-attachments/assets/a964efef-7d6f-4aca-b9d8-a000d4720204)
 
 figure-oscillator-02
+
 3 phase
+
 looks like blinking eye
 
 ![image](https://github.com/user-attachments/assets/3488201f-1cda-4ccd-8010-d79f29d4135a)
